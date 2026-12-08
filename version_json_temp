@@ -343,6 +343,17 @@
 		],
 		"deprecated": [
 		]
+	},
+{
+		"Lift-tool_Version": "1.0.99",
+		"release_date": "08/12/2026",
+		"new_features": [
+			"Teleport: tsh18 using teleport360v2.nebula.video:3080 proxy and mediakind OKTA authentication" 
+		],
+		"issues_fix": [
+		],
+		"deprecated": [
+		]
 	}
 
 
